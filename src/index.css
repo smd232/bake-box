@@ -175,3 +175,36 @@ body {
 .footer h3 {
   color: var(--sand);
 }
+
+.badge-soldout {
+  background: #bdb5ad;
+  color: #fff;
+}
+
+.low-stock {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 3px 12px;
+  border-radius: 20px;
+  background: #f8e08e;
+  color: #7a5a00;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.buy-btn {
+  display: block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: var(--brown);
+  color: var(--cream);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.buy-btn:disabled {
+  background: #bdb5ad;
+  cursor: not-allowed;
+}

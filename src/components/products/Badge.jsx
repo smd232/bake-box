@@ -1,5 +1,12 @@
 function Badge(props) {
-  const style = props.text === 'New' ? 'badge badge-new' : 'badge badge-bestseller'
+  let style = 'badge badge-bestseller'
+
+  if (props.text === 'New') {
+    style = 'badge badge-new'
+  }
+  if (props.text === 'Sold out') {
+    style = 'badge badge-soldout'
+  }
 
   return <span className={style}>{props.text}</span>
 }
