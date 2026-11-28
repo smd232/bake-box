@@ -67,17 +67,34 @@ body {
 
 /* ---------- Cards (products and reviews) ---------- */
 .row {
-  display: flex;
-  gap: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px;
 }
 
 .card {
-  flex: 1;
   background: var(--sand);
   border-top: 5px solid var(--terracotta);
   border-radius: 20px;
-  padding: 20px;
+  padding: 18px;
   box-shadow: 0 4px 12px rgba(137, 78, 63, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img {
+  width: 100%;
+  display: block;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.faded {
+  filter: grayscale(1);
+  opacity: 0.6;
 }
 
 .card h3 {

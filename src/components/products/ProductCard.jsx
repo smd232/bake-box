@@ -3,6 +3,11 @@ import Badge from './Badge'
 function ProductCard(props) {
   return (
     <div className="card">
+      <img
+        className={props.inStock ? 'card-img' : 'card-img faded'}
+        src={props.image}
+        alt={props.name}
+      />
       {!props.inStock && <Badge text="Sold out" />}
       <h3>{props.name}</h3>
       <p className="price">Rs {props.price}</p>
