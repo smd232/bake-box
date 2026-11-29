@@ -247,3 +247,17 @@ body {
   border-radius: 20px;
   text-align: center;
 }
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dotted var(--terracotta);
+}
+
+.cart-row.total {
+  border-bottom: none;
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--brown);
+}
