@@ -7,7 +7,7 @@ function ReviewCard(props) {
       <Avatar />
       <div>
         <p className="reviewer">
-          {props.name} <Rating />
+          {props.name} <Rating rating={props.rating} />
         </p>
         <p className="desc">{props.comment}</p>
       </div>

@@ -225,3 +225,25 @@ body {
   background: #bdb5ad;
   cursor: not-allowed;
 }
+
+.review-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+.average {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: var(--sand);
+  font-weight: bold;
+}
+
+.empty-msg {
+  padding: 20px;
+  border: 2px dashed var(--terracotta);
+  border-radius: 20px;
+  text-align: center;
+}
