@@ -1,0 +1,29 @@
+.stars button {
+  background: none;
+  border: none;
+  font-size: 36px;
+  color: #f5a623;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.stars button:hover {
+  transform: scale(1.2);
+}
+
+.rating-text {
+  margin: 8px 0;
+  color: #444;
+}
+
+.clear-btn {
+  padding: 6px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #eaeaea;
+}
