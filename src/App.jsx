@@ -5,18 +5,20 @@ import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
 import EventLab from './practice/EventLab'
 import WaterTracker from "./practice/WaterTracker"
+import FAQ from "./practice/FAQ"
 
 function App() {
   return (
     <div className="page">
-      <WaterTracker />
-      {/* <ShopHeader />
+      {/* <WaterTracker /> */}
+      <ShopHeader />
       <ProductSection />
       <ReviewSection />
       <CartSummary />
-      <Footer />
-      <EventLab /> */}
-    </div>
+      <FAQ />
+      <Footer /> 
+      {/* <EventLab /> */}
+      </div>
   )
 }
 
