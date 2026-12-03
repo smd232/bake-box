@@ -4,16 +4,18 @@ import ReviewSection from './components/reviews/ReviewSection'
 import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
 import EventLab from './practice/EventLab'
+import WaterTracker from "./practice/WaterTracker"
 
 function App() {
   return (
     <div className="page">
-      <ShopHeader />
+      <WaterTracker />
+      {/* <ShopHeader />
       <ProductSection />
       <ReviewSection />
       <CartSummary />
       <Footer />
-      <EventLab />
+      <EventLab /> */}
     </div>
   )
 }
