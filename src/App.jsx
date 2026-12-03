@@ -6,6 +6,7 @@ import Footer from './components/layout/Footer'
 import EventLab from './practice/EventLab'
 import WaterTracker from "./practice/WaterTracker"
 import FAQ from "./practice/FAQ"
+import StarRating from "./practice/StarRating"
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <ProductSection />
       <ReviewSection />
       <CartSummary />
+      <StarRating />
       <FAQ />
       <Footer /> 
       {/* <EventLab /> */}
