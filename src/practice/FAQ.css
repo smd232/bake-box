@@ -1,0 +1,25 @@
+.card {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 10px 0;
+  max-width: 400px;
+}
+
+.card.open {
+  border-color: #e07a5f;
+}
+
+.card button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.card p {
+  margin: 8px 0 0;
+}
