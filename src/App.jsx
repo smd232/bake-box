@@ -7,6 +7,7 @@ import EventLab from './practice/EventLab'
 import WaterTracker from "./practice/WaterTracker"
 import FAQ from "./practice/FAQ"
 import StarRating from "./practice/StarRating"
+import CakeBuilder from './practice/CakeBuilder'
 
 function App() {
   return (
@@ -17,10 +18,14 @@ function App() {
       <ReviewSection />
       <CartSummary />
       <StarRating />
+      <br />
+      <CakeBuilder />
       <FAQ />
-      <Footer /> 
+      <Footer />
       {/* <EventLab /> */}
-      </div>
+    </div>
+
+
   )
 }
 
