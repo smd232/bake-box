@@ -422,3 +422,21 @@ button {
   font-weight: bold;
   cursor: pointer;
 }
+
+.search {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 0 20px;
+  padding: 8px 14px;
+  border: 2px solid var(--red);
+  border-radius: 20px;
+  background: var(--white);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: var(--red-dark);
+  box-shadow: 0 0 0 3px var(--red-soft);
+}
