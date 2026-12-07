@@ -14,8 +14,8 @@ function App() {
   return (
     <div className="page">
       {/* <WaterTracker /> */}
-      <MoodChecker />
-      {/* <ShopHeader />
+      {/* <MoodChecker /> */}
+      <ShopHeader />
       <ProductSection />
       <ReviewSection />
       <CartSummary />
@@ -23,7 +23,7 @@ function App() {
       <br />
       <CakeBuilder />
       <FAQ />
-      <Footer /> */}
+      <Footer />
       {/* <EventLab /> */}
     </div>
 
