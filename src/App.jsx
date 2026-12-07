@@ -8,12 +8,14 @@ import WaterTracker from "./practice/WaterTracker"
 import FAQ from "./practice/FAQ"
 import StarRating from "./practice/StarRating"
 import CakeBuilder from './practice/CakeBuilder'
+import MoodChecker from './practice/MoodChecker'
 
 function App() {
   return (
     <div className="page">
       {/* <WaterTracker /> */}
-      <ShopHeader />
+      <MoodChecker />
+      {/* <ShopHeader />
       <ProductSection />
       <ReviewSection />
       <CartSummary />
@@ -21,7 +23,7 @@ function App() {
       <br />
       <CakeBuilder />
       <FAQ />
-      <Footer />
+      <Footer /> */}
       {/* <EventLab /> */}
     </div>
 
