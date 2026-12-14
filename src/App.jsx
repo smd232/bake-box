@@ -11,14 +11,16 @@ import CakeBuilder from './practice/CakeBuilder'
 import MoodChecker from './practice/MoodChecker'
 import EffectLab from './practice/EffectLab'  
 import TabTitle from './practice/TabTitle'
+import BakeTimer from './practice/BakeTimer'
 
 function App() {
   return (
     <div className="page">
       {/* <EffectLab />      */}
-      <TabTitle />
+      {/* <TabTitle /> */}
       {/* <WaterTracker /> */}
       {/* <MoodChecker /> */}
+      <BakeTimer />
       <ShopHeader />
       <ProductSection />
       <ReviewSection />
