@@ -135,9 +135,18 @@ button {
   color: var(--white);
 }
 
-.badge-bestseller { background: var(--red); }
-.badge-new { background: var(--red-dark); }
-.badge-soldout { background: var(--muted); color: var(--white); }
+.badge-bestseller {
+  background: var(--red);
+}
+
+.badge-new {
+  background: var(--red-dark);
+}
+
+.badge-soldout {
+  background: var(--muted);
+  color: var(--white);
+}
 
 /* ---------- Stock note ---------- */
 .low-stock {
@@ -439,4 +448,15 @@ button {
 .search:focus {
   border-color: var(--red-dark);
   box-shadow: 0 0 0 3px var(--red-soft);
+}
+
+button.chip {
+  background: white;
+  color: #7b1e22;
+  border: 2px solid #d9b9b0;
+}
+
+button.chip.on {
+  background: #7b1e22;
+  color: white;
 }
