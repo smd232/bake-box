@@ -9,10 +9,12 @@ import FAQ from "./practice/FAQ"
 import StarRating from "./practice/StarRating"
 import CakeBuilder from './practice/CakeBuilder'
 import MoodChecker from './practice/MoodChecker'
+import EffectLab from './practice/EffectLab'  
 
 function App() {
   return (
     <div className="page">
+      <EffectLab />     
       {/* <WaterTracker /> */}
       {/* <MoodChecker /> */}
       <ShopHeader />
