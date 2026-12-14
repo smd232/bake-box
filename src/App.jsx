@@ -12,6 +12,7 @@ import MoodChecker from './practice/MoodChecker'
 import EffectLab from './practice/EffectLab'  
 import TabTitle from './practice/TabTitle'
 import BakeTimer from './practice/BakeTimer'
+import NoteBox from './practice/NoteBox'
 
 function App() {
   return (
@@ -20,7 +21,8 @@ function App() {
       {/* <TabTitle /> */}
       {/* <WaterTracker /> */}
       {/* <MoodChecker /> */}
-      <BakeTimer />
+      {/* <BakeTimer /> */}
+      <NoteBox /> 
       <ShopHeader />
       <ProductSection />
       <ReviewSection />
